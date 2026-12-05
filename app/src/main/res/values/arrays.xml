@@ -56,4 +56,39 @@
         <item>4.8</item>
     </string-array>
 
+
+    <string-array name="telefonos" translatable="false">
+        <item>968 000 001</item>
+        <item>968 000 002</item>
+        <item>968 000 003</item>
+        <item>968 000 004</item>
+        <item>968 000 005</item>
+        <item>968 000 006</item>
+        <item>968 000 007</item>
+        <item>968 000 008</item>
+    </string-array>
+
+    <string-array name="direcciones" translatable="false">
+        <item>Plaza del Ayuntamiento, Cartagena, Murcia</item>
+        <item>Calle Mayor, Cartagena, Murcia</item>
+        <item>Plaza San Francisco, Cartagena, Murcia</item>
+        <item>Calle del Carmen, Cartagena, Murcia</item>
+        <item>Plaza de España, Cartagena, Murcia</item>
+        <item>Calle Santa Florentina, Cartagena, Murcia</item>
+        <item>Calle Jabonerías, Cartagena, Murcia</item>
+        <item>Paseo Alfonso XII, Cartagena, Murcia</item>
+    </string-array>
+
+    <string-array name="webs" translatable="false">
+        <!-- webs falsas -->
+        <item>https://ejemplo.com/marinera</item>
+        <item>https://ejemplo.com/tapeo</item>
+        <item>https://ejemplo.com/esquina-murciana</item>
+        <item>https://ejemplo.com/casa-pepe</item>
+        <item>https://ejemplo.com/rincon-sabor</item>
+        <item>https://ejemplo.com/bar-plaza</item>
+        <item>https://ejemplo.com/tasquita</item>
+        <item>https://ejemplo.com/meson-puerto</item>
+    </string-array>
+
 </resources>
