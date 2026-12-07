@@ -9,7 +9,7 @@ import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
 import android.widget.RatingBar;
-import android.widget.Switch;
+import androidx.appcompat.widget.SwitchCompat;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -27,9 +27,9 @@ public class ResenaActivity extends AppCompatActivity {
         // los datos de los bares y sus tapas
         private String[] nombresBares;
         private String[] nombresTapas;
-        private String[] descripcionesTapas;
+
         private String[] preciosBase;
-        private String[] valoraciones;
+
 
 
         //posicion del bar actual
@@ -42,10 +42,7 @@ public class ResenaActivity extends AppCompatActivity {
 
         // Información de la tapa seleccionada
         private TextView tvNombreTapa;
-        private TextView tvDescripcionTapa;
-        private TextView tvPrecioBase;
 
-        private RatingBar rbMediaTapa;
         // Puntuacion y opinion de la resena
         private RatingBar rbPuntuacion;
         private TextView tvOpinionPuntuacion;
@@ -60,10 +57,10 @@ public class ResenaActivity extends AppCompatActivity {
         private CheckBox cbPicante;
 
 
-        private Switch swMeGusta;
+        private SwitchCompat swMeGusta;
         private TextView tvMeGusta;
         private CheckBox cbEstudiante;
-        private TextView tvResumen;
+
         private EditText etComentario;
         private TextView tvContadorCaracteres;
 
@@ -71,13 +68,21 @@ public class ResenaActivity extends AppCompatActivity {
         protected void onCreate(Bundle savedInstanceState) {
             super.onCreate(savedInstanceState);
             setContentView(R.layout.activity_resena);
+            //la toolbar
+            androidx.appcompat.widget.Toolbar toolbar = findViewById(R.id.toolbar);
+            setSupportActionBar(toolbar);
 
+            if (getSupportActionBar() != null) {
+                getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+            }
+
+            toolbar.setNavigationOnClickListener(v ->
+                    getOnBackPressedDispatcher().onBackPressed()
+            );
             //cargo datos del array.xml
             nombresBares = getResources().getStringArray(R.array.bares);
             nombresTapas = getResources().getStringArray(R.array.tapas);
-            descripcionesTapas = getResources().getStringArray(R.array.descripciones_tapas);
             preciosBase = getResources().getStringArray(R.array.precios_base);
-            valoraciones = getResources().getStringArray(R.array.valoraciones);
 
             barActual = getIntent().getIntExtra(
                     Constantes.EXTRA_POSICION_BAR, -1
@@ -94,7 +99,6 @@ public class ResenaActivity extends AppCompatActivity {
             swMeGusta = findViewById(R.id.swMeGusta);
             tvMeGusta = findViewById(R.id.tvMeGusta);
             cbEstudiante = findViewById(R.id.cbEstudiante);
-            tvResumen = findViewById(R.id.tvResumen);
 
             etComentario = findViewById(R.id.etComentario);
             tvContadorCaracteres = findViewById(R.id.tvContadorCaracteres);
@@ -104,9 +108,6 @@ public class ResenaActivity extends AppCompatActivity {
 
             // Conectar los elementos de la tapa
             tvNombreTapa = findViewById(R.id.tvNombreTapa);
-            tvDescripcionTapa = findViewById(R.id.tvDescripcionTapa);
-            tvPrecioBase = findViewById(R.id.tvPrecioBase);
-            rbMediaTapa = findViewById(R.id.rbMediaTapa);
             rbPuntuacion = findViewById(R.id.rbPuntuacion);
             tvOpinionPuntuacion = findViewById(R.id.tvOpinionPuntuacion);
             rgTamano = findViewById(R.id.rgTamano);
@@ -277,7 +278,7 @@ public class ResenaActivity extends AppCompatActivity {
                     comentario
             );
 
-            tvResumen.setText(resumen);
+
 
             Intent resultado = new Intent();
             resultado.putExtra(Constantes.EXTRA_RESENA, resumen);
@@ -311,7 +312,6 @@ public class ResenaActivity extends AppCompatActivity {
 
                         tvOpinionPuntuacion.setText(R.string.opinion_sin_puntuar);
 
-                        tvResumen.setText(R.string.resumen_inicial);
 
                         Toast.makeText(this, R.string.toast_formulario_limpio,
                                 Toast.LENGTH_SHORT).show();
@@ -325,10 +325,6 @@ public class ResenaActivity extends AppCompatActivity {
         private void actualizarBar() {
             tvNombreBar.setText(nombresBares[barActual]);
             tvNombreTapa.setText(nombresTapas[barActual]);
-            tvDescripcionTapa.setText(descripcionesTapas[barActual]);
-            tvPrecioBase.setText(getString(R.string.precio_base, preciosBase[barActual]));
-
-            rbMediaTapa.setRating(Float.parseFloat(valoraciones[barActual]));
         }
     }
 
