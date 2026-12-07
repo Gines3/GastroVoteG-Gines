@@ -2,14 +2,12 @@ package es.dam.gastrovote.rodriguezmorales;
 import android.content.Intent;
 import android.text.Editable;
 import android.text.TextWatcher;
-import android.widget.ProgressBar;
 import android.widget.SeekBar;
 import android.widget.RadioGroup;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
-import android.widget.ImageButton;
 import android.widget.RatingBar;
 import android.widget.Switch;
 import android.widget.TextView;
@@ -33,29 +31,20 @@ public class ResenaActivity extends AppCompatActivity {
         private String[] preciosBase;
         private String[] valoraciones;
 
-        private boolean[] baresValorados = new boolean[8];
-        private boolean logroDesbloqueado = false;
-
-        private TextView tvProgresoRuta;
-        private ProgressBar pbRuta;
-
-        //para guardar si esta marcado como favorito
-        private boolean[] favoritos = new boolean[8];
 
         //posicion del bar actual
         private int barActual = 0;
 
         // Elementos del selector de bares
-        private Button btnBarAnterior;
-        private Button btnBarSiguiente;
+
         private TextView tvNombreBar;
-        private TextView tvPosicionBar;
+
 
         // Información de la tapa seleccionada
         private TextView tvNombreTapa;
         private TextView tvDescripcionTapa;
         private TextView tvPrecioBase;
-        private ImageButton btnFavorito;
+
         private RatingBar rbMediaTapa;
         // Puntuacion y opinion de la resena
         private RatingBar rbPuntuacion;
@@ -70,9 +59,7 @@ public class ResenaActivity extends AppCompatActivity {
         private CheckBox cbSinGluten;
         private CheckBox cbPicante;
 
-        private EditText etBar;
-        private EditText etTapa;
-        private EditText etPrecio;
+
         private Switch swMeGusta;
         private TextView tvMeGusta;
         private CheckBox cbEstudiante;
@@ -84,7 +71,6 @@ public class ResenaActivity extends AppCompatActivity {
         protected void onCreate(Bundle savedInstanceState) {
             super.onCreate(savedInstanceState);
             setContentView(R.layout.activity_resena);
-            btnFavorito = findViewById(R.id.btnFavorito);
 
             //cargo datos del array.xml
             nombresBares = getResources().getStringArray(R.array.bares);
@@ -104,13 +90,7 @@ public class ResenaActivity extends AppCompatActivity {
             }
 
 
-            tvProgresoRuta = findViewById(R.id.tvProgresoRuta);
-            pbRuta = findViewById(R.id.pbRuta);
 
-
-            etBar = findViewById(R.id.etBar);
-            etTapa = findViewById(R.id.etTapa);
-            etPrecio = findViewById(R.id.etPrecio);
             swMeGusta = findViewById(R.id.swMeGusta);
             tvMeGusta = findViewById(R.id.tvMeGusta);
             cbEstudiante = findViewById(R.id.cbEstudiante);
@@ -120,10 +100,7 @@ public class ResenaActivity extends AppCompatActivity {
             tvContadorCaracteres = findViewById(R.id.tvContadorCaracteres);
 
             // Conectar los elementos del selector
-            btnBarAnterior = findViewById(R.id.btnBarAnterior);
-            btnBarSiguiente = findViewById(R.id.btnBarSiguiente);
             tvNombreBar = findViewById(R.id.tvNombreBar);
-            tvPosicionBar = findViewById(R.id.tvPosicionBar);
 
             // Conectar los elementos de la tapa
             tvNombreTapa = findViewById(R.id.tvNombreTapa);
@@ -139,7 +116,6 @@ public class ResenaActivity extends AppCompatActivity {
             //sb = seekbar, tv = textView
             sbCalidadPrecio = findViewById(R.id.sbCalidadPrecio);
             tvCalidadPrecio = findViewById(R.id.tvCalidadPrecio);
-            btnFavorito = findViewById(R.id.btnFavorito);
 
             Button btnLimpiar = findViewById(R.id.btnLimpiar);
             Button btnPublicarResena = findViewById(R.id.btnPublicarResena);
@@ -174,32 +150,6 @@ public class ResenaActivity extends AppCompatActivity {
                 }
             });
 
-
-            //llenar el corazon , favorito llamando al metodo actualizarIcono
-            btnFavorito.setOnClickListener(v -> {
-                favoritos[barActual] = !favoritos[barActual];
-                actualizarIconoFavorito();
-            });
-            // Seleccionar el bar anterior
-            btnBarAnterior.setOnClickListener(v -> {
-                barActual--;
-
-                if (barActual < 0) {
-                    barActual = nombresBares.length - 1;
-                }
-
-                actualizarBar();
-            });
-            // Seleccionar el siguiente bar
-            btnBarSiguiente.setOnClickListener(v -> {
-                barActual++;
-
-                if (barActual >= nombresBares.length) {
-                    barActual = 0;
-                }
-
-                actualizarBar();
-            });
             swMeGusta.setOnCheckedChangeListener((buttonView, isChecked) -> {
                 if (isChecked) {
                     tvMeGusta.setText(R.string.me_gusta_activado);
@@ -419,11 +369,9 @@ public class ResenaActivity extends AppCompatActivity {
             tvNombreTapa.setText(nombresTapas[barActual]);
             tvDescripcionTapa.setText(descripcionesTapas[barActual]);
             tvPrecioBase.setText(getString(R.string.precio_base, preciosBase[barActual]));
+
             rbMediaTapa.setRating(Float.parseFloat(valoraciones[barActual]));
-
-            actualizarIconoFavorito();
         }
-
     }
 
 
