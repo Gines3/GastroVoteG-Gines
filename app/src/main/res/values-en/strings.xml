@@ -70,5 +70,17 @@
     <string name="toast_resena_publicada">Review published!</string>
     <string name="etiquetas_ninguna">None</string>
     <string name="separador_bar_tapa"> · </string>
+
+    <string name="nueva_reseña">New review</string>
+    <string name="marinera">Taberna La Marinera</string>
+    <string name="saludo_alumno">Hello, Ginés!</string>
+    <string name="saludo_inicial">Hello!</string>
+    <string name="saludo_personalizado">Hello, %1$s!</string>
+    <string name="progreso_titulo">Route:</string>
+    <string name="progreso_formato">%1$d of 8 bars</string>
+    <string name="estado_sin_conexion">● No connection</string>
+    <string name="estado_wifi">● Connected via Wi-Fi</string>
+    <string name="estado_datos">● Connected via mobile data</string>
+    <string name="ver_la_ruta">VIEW THE ROUTE</string>
     <string name="resumen_resena">Tapa: %1$s\nBar: %2$s\nSize: %3$s\nBase price: %4$s €\nPrice according to size: %5$s €\nStudent discount: %6$s €\nFinal price: %7$s €\nRating: %8$s/5\nValue for money: %9$d/10\nLike: %10$s\nTags: %11$s\nComment: %12$s</string>
 </resources>
