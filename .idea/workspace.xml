@@ -26,9 +26,11 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4850078e-95b7-4767-8184-2fb0cbba1d3a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
+    <list default="true" id="4850078e-95b7-4767-8184-2fb0cbba1d3a" name="Changes" comment="Quito más campos innecesarios y modifico otros, añadiendo parte de la funcionalidad">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/activity_resena.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_resena.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/res/values/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values/strings.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -213,13 +215,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Creo fondo_tarjeta.xml para tener el color del fondo de la tarjeta y definir su aspecto" />
-    <MESSAGE value="Añado y hago cambios a los colores para que sean más bonitos" />
-    <MESSAGE value="Añado los nuevos campos al activity_main.xml para que la interfaz se parezca al modelo mostrado en el pdf , y oculto los que ya no son necesarios para mantener compatibilidad" />
-    <MESSAGE value="Añado las dos imagenes de corazon para adaptarlo mejor al enunciado" />
-    <MESSAGE value="Añado los nuevos strings necesarios a strings.xml y creo arrays.xml para los datos de bares y tapas" />
-    <MESSAGE value="Diseño la interfaz de Gastrovote añadiendo los nuevos datos y arreglando fallos anteriores(signos &lt; &gt; no funcionaban) , poniendo ScrollView como raiz" />
-    <MESSAGE value="Añado la funcionalidad de los 8 bares , la navegacion de estos , las tapas y la gestion de favoritos" />
     <MESSAGE value="Añado los nuevos strings y cambio calidad_precio_inicial , para que se ajuste a calidad_precio_valor(antes era &quot;5/10&quot;, ahora es &quot;Calidad-precio: 5/10&quot;" />
     <MESSAGE value="Añado la funcionalidad de valoración(las estrellas), tamaño de tapa(el radiogroup), calidad-precio (el seekbar con el textview) y etiquetas(checkbox)" />
     <MESSAGE value="Añado el string para la ampliacion opcional Contador de caracteres" />
@@ -238,7 +233,14 @@
     <MESSAGE value="Creo los colores para el modo oscuro" />
     <MESSAGE value="Quito referencias a los campos redundantes, sustituyendolo por tools:text para que no se rompa, tambien implemento el tercer estilo de Styles.xml en varios campos que usaban el colorTexto secundario de colors.xml" />
     <MESSAGE value="Añado los datos a array(En la carpeta correcta)" />
-    <option name="LAST_COMMIT_MESSAGE" value="Añado los datos a array(En la carpeta correcta)" />
+    <MESSAGE value="Actualizo el metodo Actualizar bar" />
+    <MESSAGE value="Borro los campos innecesarios" />
+    <MESSAGE value="Borro metodos innecesarios" />
+    <MESSAGE value="Quito los campos innecesarios" />
+    <MESSAGE value="Añado string  separador tapa" />
+    <MESSAGE value="Termino la interfaz de Resena usando toolbar" />
+    <MESSAGE value="Quito más campos innecesarios y modifico otros, añadiendo parte de la funcionalidad" />
+    <option name="LAST_COMMIT_MESSAGE" value="Quito más campos innecesarios y modifico otros, añadiendo parte de la funcionalidad" />
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">
