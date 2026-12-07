@@ -416,7 +416,6 @@ public class ResenaActivity extends AppCompatActivity {
         // Actualizar la información del bar seleccionado
         private void actualizarBar() {
             tvNombreBar.setText(nombresBares[barActual]);
-            tvPosicionBar.setText(getString(R.string.posicion_bar, barActual + 1, nombresBares.length));
             tvNombreTapa.setText(nombresTapas[barActual]);
             tvDescripcionTapa.setText(descripcionesTapas[barActual]);
             tvPrecioBase.setText(getString(R.string.precio_base, preciosBase[barActual]));
