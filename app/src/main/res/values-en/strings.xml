@@ -69,5 +69,6 @@
     <string name="toast_puntuar">Rate the tapa before publishing</string>
     <string name="toast_resena_publicada">Review published!</string>
     <string name="etiquetas_ninguna">None</string>
+    <string name="separador_bar_tapa"> · </string>
     <string name="resumen_resena">Tapa: %1$s\nBar: %2$s\nSize: %3$s\nBase price: %4$s €\nPrice according to size: %5$s €\nStudent discount: %6$s €\nFinal price: %7$s €\nRating: %8$s/5\nValue for money: %9$d/10\nLike: %10$s\nTags: %11$s\nComment: %12$s</string>
 </resources>
