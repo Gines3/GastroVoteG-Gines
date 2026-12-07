@@ -320,49 +320,7 @@ public class ResenaActivity extends AppCompatActivity {
                     .setNegativeButton(R.string.dialog_limpiar_cancelar, null)
                     .show();
         }
-        private void actualizarProgresoRuta() {
 
-            baresValorados[barActual] = true;
-
-            int cantidadBares = 0;
-
-            for (boolean valorado : baresValorados) {
-                if (valorado) {
-                    cantidadBares++;
-                }
-            }
-
-            pbRuta.setProgress(cantidadBares);
-
-            tvProgresoRuta.setText(
-                    getString(R.string.progreso_ruta, cantidadBares)
-            );
-
-            if (cantidadBares == 3 && !logroDesbloqueado) {
-
-                logroDesbloqueado = true;
-
-                new AlertDialog.Builder(this)
-                        .setTitle(R.string.logro_titulo)
-                        .setMessage(R.string.logro_mensaje)
-                        .setPositiveButton(R.string.aceptar, null)
-                        .show();
-            }
-        }
-        private void actualizarIconoFavorito() {
-            if (favoritos[barActual]) {
-                btnFavorito.setImageResource(R.drawable.ic_corazon_lleno);
-            } else {
-                btnFavorito.setImageResource(R.drawable.ic_corazon_vacio);
-            }
-            if (favoritos[barActual]) {
-                Toast.makeText(this, R.string.toast_favorito_anadido,
-                        Toast.LENGTH_SHORT).show();
-            } else {
-                Toast.makeText(this, R.string.toast_favorito_quitado,
-                        Toast.LENGTH_SHORT).show();
-            }
-        }
         // Actualizar la información del bar seleccionado
         private void actualizarBar() {
             tvNombreBar.setText(nombresBares[barActual]);
