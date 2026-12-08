@@ -143,4 +143,100 @@ public class MainActivity extends AppCompatActivity {
             tvEstadoConexion.setText(R.string.estado_sin_conexion);
         }
     }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.menu_principal, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+
+        int id = item.getItemId();
+
+        if (id == R.id.menu_ajustes) {
+
+            Intent intent = new Intent(MainActivity.this, AjustesActivity.class
+            );
+
+            startActivity(intent);
+            return true;
+
+        } else if (id == R.id.menu_acerca) {
+
+            new AlertDialog.Builder(this)
+                    .setTitle(R.string.acerca_titulo)
+                    .setMessage(R.string.acerca_mensaje)
+                    .setPositiveButton(android.R.string.ok, null)
+                    .show();
+
+            return true;
+
+        } else if (id == R.id.menu_compartir) {
+
+            Intent compartir = new Intent(Intent.ACTION_SEND);
+            compartir.setType("text/plain");
+            compartir.putExtra(Intent.EXTRA_TEXT, getString(R.string.compartir_texto)
+            );
+
+            startActivity(Intent.createChooser(compartir, getString(R.string.menu_compartir)
+            ));
+
+            return true;
+        }
+
+        return super.onOptionsItemSelected(item);
+    }
+    private void actualizarSaludo() {
+
+        String nombre = preferencias.obtenerNombre();
+
+        if (nombre == null || nombre.trim().isEmpty()
+                || nombre.equals("Usuario")) {
+
+            tvSaludo.setText(R.string.saludo_inicial);
+
+        } else {
+
+            tvSaludo.setText(
+                    getString(R.string.saludo_personalizado, nombre)
+            );
+        }
+    }
+
+    private void crearCanalNotificaciones() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            NotificationChannel canal = new NotificationChannel(
+                    Constantes.CANAL_NOTIFICACIONES,
+                    getString(R.string.canal_notificaciones),
+                    NotificationManager.IMPORTANCE_DEFAULT
+            );
+
+            canal.setDescription(
+                    getString(R.string.descripcion_canal_notificaciones)
+            );
+
+            NotificationManager gestor = getSystemService(NotificationManager.class);
+
+            if (gestor != null) {
+                gestor.createNotificationChannel(canal);
+            }
+        }
+    }
+
+    private void solicitarPermisoNotificaciones() {
+        if (Build.VERSION.SDK_INT >= 33
+                && preferencias.obtenerNotificaciones()
+                && ContextCompat.checkSelfPermission(
+                this,
+                Manifest.permission.POST_NOTIFICATIONS
+        ) != PackageManager.PERMISSION_GRANTED) {
+
+            solicitudPermisoNotificaciones.launch(
+                    Manifest.permission.POST_NOTIFICATIONS
+            );
+        }
+    }
+
 }
