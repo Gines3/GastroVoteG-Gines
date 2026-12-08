@@ -80,6 +80,7 @@
     <string name="estado_sin_conexion">● Sin conexión</string>
     <string name="estado_wifi">● Conectado por Wi-Fi</string>
     <string name="estado_datos">● Conectado por datos móviles</string>
+    <string name="estado_ethernet">● Conectado por Ethernet</string>
     <string name="ver_la_ruta">VER LA RUTA</string>
     <string name="resumen_resena">Tapa: %1$s\nBar: %2$s\nTamaño: %3$s\nPrecio base: %4$s €\nPrecio según tamaño: %5$s €\nDescuento estudiante: %6$s €\nPrecio final: %7$s €\nPuntuación: %8$s/5\nCalidad-precio: %9$d/10\nMe gusta: %10$s\nEtiquetas: %11$s\nComentario: %12$s</string>
     <string name="titulo_ruta">Ruta gastronómica</string>
@@ -105,6 +106,8 @@
     <string name="conexion_sin_red">Sin conexión: la web del bar no estará disponible.</string>
     <string name="conexion_wifi">Conectado por Wi-Fi</string>
     <string name="conexion_datos">Conectado por datos móviles</string>
+    <string name="conexion_ethernet">Conectado por Ethernet</string>
+
     <string name="no_app_disponible">No hay ninguna aplicación disponible para esta acción.</string>
     <string name="marca_resenada">✓</string>
 
