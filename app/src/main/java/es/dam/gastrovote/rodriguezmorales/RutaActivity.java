@@ -4,7 +4,6 @@ package es.dam.gastrovote.rodriguezmorales;
 //Ginés Rodríguez Morales 2 DAM
 
 import android.content.Intent;
-import android.graphics.Color;
 import android.graphics.Typeface;
 import android.view.Gravity;
 import android.os.Bundle;
@@ -69,6 +68,7 @@ public class RutaActivity extends AppCompatActivity {
         return true;
     }
 
+
     private void mostrarBares() {
 
         contenedorBares.removeAllViews();
@@ -99,7 +99,7 @@ public class RutaActivity extends AppCompatActivity {
             nombreBar.setText(bares[i]);
             nombreBar.setTextSize(18);
             nombreBar.setTypeface(null, Typeface.BOLD);
-            nombreBar.setTextColor(Color.BLACK);
+            nombreBar.setTextColor(getColor(R.color.texto));
 
             nombreBar.setLayoutParams(new LinearLayout.LayoutParams(
                     0,
@@ -114,7 +114,7 @@ public class RutaActivity extends AppCompatActivity {
                             : R.string.texto_no_favorito
             );
             botonFavorito.setTextSize(25);
-            botonFavorito.setTextColor(Color.RED);
+            botonFavorito.setTextColor(getColor(R.color.color_principal));
             botonFavorito.setGravity(Gravity.CENTER);
 
             filaSuperior.addView(nombreBar);
@@ -135,16 +135,7 @@ public class RutaActivity extends AppCompatActivity {
             TextView nombreTapa = new TextView(this);
             nombreTapa.setText(getString(R.string.texto_tapa, tapas[i]));
             nombreTapa.setTextSize(15);
-            nombreTapa.setTextColor(Color.DKGRAY);
-
-            TextView estadoResena = new TextView(this);
-            estadoResena.setText(
-                    baresResenados[i]
-                            ? R.string.texto_resenado
-                            : R.string.texto_sin_resenar
-            );
-            estadoResena.setTextSize(14);
-            estadoResena.setTextColor(Color.DKGRAY);
+            nombreTapa.setTextColor(getColor(R.color.texto_secundario));
 
             botonFavorito.setOnClickListener(v -> {
                 favoritos[posicion] = !favoritos[posicion];
@@ -174,9 +165,9 @@ public class RutaActivity extends AppCompatActivity {
 
             tarjeta.addView(filaSuperior);
             tarjeta.addView(nombreTapa);
-            tarjeta.addView(estadoResena);
 
             contenedorBares.addView(tarjeta);
         }
     }
+
 }
