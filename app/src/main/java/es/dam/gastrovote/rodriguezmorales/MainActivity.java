@@ -72,6 +72,9 @@ public class MainActivity extends AppCompatActivity {
         super.onResume();
 
         if (preferencias != null) {
+
+            actualizarSaludo();
+
             int cantidadBares = getResources()
                     .getStringArray(R.array.bares).length;
 
