@@ -184,6 +184,27 @@ public class ResenaActivity extends AppCompatActivity {
             });
             //para que siempre muestre el primer bar al iniciar
             actualizarBar();
+
+            getOnBackPressedDispatcher().addCallback(this,
+                    new OnBackPressedCallback(true) {
+                        @Override
+                        public void handleOnBackPressed() {
+
+                            if (hayDatosIntroducidos()) {
+                                new AlertDialog.Builder(ResenaActivity.this)
+                                        .setTitle("¿Descartar la reseña?")
+                                        .setMessage("Si sales ahora, perderás los cambios que has realizado.")
+                                        .setPositiveButton("Descartar", (dialog, which) -> {
+                                            setResult(RESULT_CANCELED);
+                                            finish();
+                                        })
+                                        .setNegativeButton("Seguir escribiendo", null)
+                                        .show();
+                            } else {
+                                finish();
+                            }
+                        }
+                    });
         }
 
         private void publicarResena() {
