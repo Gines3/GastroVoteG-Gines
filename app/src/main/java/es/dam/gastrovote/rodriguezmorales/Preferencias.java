@@ -93,12 +93,15 @@ public class Preferencias {
     }
 
     public void guardarResena(int posicion, String resena) {
-        preferencias.edit().putString("ultima_resena_" + posicion, resena).apply();
+        preferencias.edit()
+                .putString(Constantes.CLAVE_ULTIMA_RESENA + posicion, resena)
+                .apply();
     }
 
     public String obtenerResena(int posicion) {
-        return preferencias.getString("ultima_resena_" + posicion, ""
+        return preferencias.getString(
+                Constantes.CLAVE_ULTIMA_RESENA + posicion,
+                ""
         );
     }
-
 }
