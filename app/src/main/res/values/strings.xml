@@ -70,7 +70,7 @@
     <string name="toast_resena_publicada">¡Reseña publicada!</string>
     <string name="etiquetas_ninguna">Ninguna</string>
     <string name="separador_bar_tapa"> · </string>
-    <string name="nueva_reseña"> Nueva reseña</string>
+    <string name="nueva_resena"> Nueva reseña</string>
     <string name="marinera">Taberna La Marinera</string>
     <string name="saludo_alumno">¡Hola, Ginés!</string>
     <string name="saludo_inicial">¡Hola!</string>
@@ -84,9 +84,27 @@
     <string name="resumen_resena">Tapa: %1$s\nBar: %2$s\nTamaño: %3$s\nPrecio base: %4$s €\nPrecio según tamaño: %5$s €\nDescuento estudiante: %6$s €\nPrecio final: %7$s €\nPuntuación: %8$s/5\nCalidad-precio: %9$d/10\nMe gusta: %10$s\nEtiquetas: %11$s\nComentario: %12$s</string>
     <string name="titulo_ruta">Ruta gastronómica</string>
     <string name="texto_tapa">Tapa: %1$s</string>
+    <string name="texto_favorito">♥</string>
+    <string name="texto_no_favorito">♡</string>
     <string name="texto_resenado">✓ Reseñado</string>
     <string name="texto_sin_resenar">Sin reseñar</string>
-    <string name="texto_favorito">★</string>
-    <string name="texto_no_favorito">☆</string>
-
+    <string name="titulo_ficha">Ficha del bar</string>
+    <string name="marcar_favorito">Añadir a favoritos ♥</string>
+    <string name="quitar_favorito">Quitar de favoritos ♥</string>
+    <string name="ultima_resena">Tu última reseña</string>
+    <string name="sin_resenas">Todavía no has publicado ninguna reseña.</string>
+    <string name="escribir_resena">Escribir reseña</string>
+    <string name="etiqueta_precio">Precio: %1$s €</string>
+    <string name="etiqueta_valoracion">Puntuación: %1$s</string>
+    <string name="etiqueta_direccion">Dirección: %1$s</string>
+    <string name="etiqueta_telefono">Teléfono: %1$s</string>
+    <string name="llamar_bar">Llamar</string>
+    <string name="web_bar">Ver página web</string>
+    <string name="como_llegar">Cómo llegar</string>
+    <string name="compartir_bar">Compartir</string>
+    <string name="conexion_sin_red">Sin conexión: la web del bar no estará disponible.</string>
+    <string name="conexion_wifi">Conectado por Wi-Fi</string>
+    <string name="conexion_datos">Conectado por datos móviles</string>
+    <string name="no_app_disponible">No hay ninguna aplicación disponible para esta acción.</string>
 </resources>
+

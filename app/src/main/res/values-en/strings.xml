@@ -71,7 +71,7 @@
     <string name="etiquetas_ninguna">None</string>
     <string name="separador_bar_tapa"> · </string>
 
-    <string name="nueva_reseña">New review</string>
+    <string name="nueva_resena">New review</string>
     <string name="marinera">Taberna La Marinera</string>
     <string name="saludo_alumno">Hello, Ginés!</string>
     <string name="saludo_inicial">Hello!</string>
@@ -85,8 +85,27 @@
     <string name="resumen_resena">Tapa: %1$s\nBar: %2$s\nSize: %3$s\nBase price: %4$s €\nPrice according to size: %5$s €\nStudent discount: %6$s €\nFinal price: %7$s €\nRating: %8$s/5\nValue for money: %9$d/10\nLike: %10$s\nTags: %11$s\nComment: %12$s</string>
     <string name="titulo_ruta">Gastronomic route</string>
     <string name="texto_tapa">Tapa: %1$s</string>
+    <string name="texto_favorito">♥</string>
+    <string name="texto_no_favorito">♡</string>
     <string name="texto_resenado">✓ Reviewed</string>
     <string name="texto_sin_resenar">Not reviewed</string>
-    <string name="texto_favorito">★</string>
-    <string name="texto_no_favorito">☆</string>
+    <string name="titulo_ficha">Bar details</string>
+    <string name="marcar_favorito">Add to favourites ♥</string>
+    <string name="quitar_favorito">Remove from favourites ♥</string>
+    <string name="ultima_resena">Your latest review</string>
+    <string name="sin_resenas">You have not published any reviews yet.</string>
+    <string name="escribir_resena">Write a review</string>
+    <string name="etiqueta_precio">Price: %1$s €</string>
+    <string name="etiqueta_valoracion">Rating: %1$s</string>
+    <string name="etiqueta_direccion">Address: %1$s</string>
+    <string name="etiqueta_telefono">Phone: %1$s</string>
+    <string name="llamar_bar">Call</string>
+    <string name="web_bar">Open website</string>
+    <string name="como_llegar">Get directions</string>
+    <string name="compartir_bar">Share</string>
+    <string name="conexion_sin_red">No connection: the bars website is unavailable.</string>
+    <string name="conexion_wifi">Connected via Wi-Fi</string>
+    <string name="conexion_datos">Connected via mobile data</string>
+    <string name="no_app_disponible">No app is available for this action.</string>
+
 </resources>
