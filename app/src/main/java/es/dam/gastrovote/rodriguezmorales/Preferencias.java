@@ -91,4 +91,14 @@ public class Preferencias {
 
         return resultado;
     }
+
+    public void guardarResena(int posicion, String resena) {
+        preferencias.edit().putString("ultima_resena_" + posicion, resena).apply();
+    }
+
+    public String obtenerResena(int posicion) {
+        return preferencias.getString("ultima_resena_" + posicion, ""
+        );
+    }
+
 }
