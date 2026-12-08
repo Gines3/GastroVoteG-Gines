@@ -118,6 +118,18 @@ public class RutaActivity extends AppCompatActivity {
             botonFavorito.setGravity(Gravity.CENTER);
 
             filaSuperior.addView(nombreBar);
+
+            // Marca si el bar ya ha sido reseñado
+            if (baresResenados[i]) {
+                TextView marcaResenada = new TextView(this);
+                marcaResenada.setText(R.string.marca_resenada);
+                marcaResenada.setTextSize(20);
+                marcaResenada.setTextColor(getColor(R.color.color_principal));
+                marcaResenada.setPadding(0, 0, 12, 0);
+
+                filaSuperior.addView(marcaResenada);
+            }
+
             filaSuperior.addView(botonFavorito);
 
             TextView nombreTapa = new TextView(this);
