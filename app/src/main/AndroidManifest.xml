@@ -26,6 +26,19 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.GastroVote">
+
+        <activity
+            android:name=".ResenaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DetalleBarActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RutaActivity"
+            android:exported="false" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
