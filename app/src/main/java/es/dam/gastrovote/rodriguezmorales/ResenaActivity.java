@@ -337,6 +337,18 @@ public class ResenaActivity extends AppCompatActivity {
             tvNombreBar.setText(nombresBares[barActual]);
             tvNombreTapa.setText(nombresTapas[barActual]);
         }
+    private boolean hayDatosIntroducidos() {
+
+        return rbPuntuacion.getRating() > 0
+                || !etComentario.getText().toString().trim().isEmpty()
+                || cbVegetariana.isChecked()
+                || cbSinGluten.isChecked()
+                || cbPicante.isChecked()
+                || swMeGusta.isChecked()
+                || cbEstudiante.isChecked()
+                || rgTamano.getCheckedRadioButtonId() != R.id.rbTapa
+                || sbCalidadPrecio.getProgress() != 5;
+    }
     }
 
 
