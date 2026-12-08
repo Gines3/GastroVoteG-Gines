@@ -111,3 +111,117 @@ La aplicación utiliza un catálogo de 8 bares predefinidos y no permite añadir
 Hay datos que no se han implementado como la direccion y el Telefono
 
 Ayudas externas: youtube, w3schools, las paginas webs del modulo , traductor ingles 
+
+<<Entrega 2>> 
+Entrega 2 – UT3
+
+Funcionalidades implementadas
+
+Navegación entre las distintas pantallas de la aplicación mediante Activities e Intents.
+
+Listado de los ocho bares con acceso a sus fichas individuales.
+
+Visualización de información de cada bar: tapa, descripción, precio, valoración, dirección y teléfono.
+
+Publicación de reseñas y devolución del resultado a la ficha del bar.
+
+Gestión de bares favoritos y reseñas realizadas.
+
+Almacenamiento de preferencias mediante SharedPreferences: nombre del usuario, notificaciones, favoritos y bares reseñados.
+
+Pantalla de ajustes para modificar el nombre y activar o desactivar las notificaciones.
+
+Menú de opciones con acceso a Ajustes, Acerca de y Compartir.
+
+Comunicación con otras aplicaciones mediante Intents implícitos: teléfono, navegador, Google Maps y compartir.
+
+Detección del estado de conexión y desactivación del botón Web cuando no hay conexión.
+
+Sistema de notificaciones con canal propio y solicitud del permiso en Android 13 o superior.
+
+Conservación de los datos del formulario al girar la pantalla.
+
+Diagrama: 
+MainActivity
+    |
+    |---- AjustesActivity
+    |
+    |---- Acerca de (diálogo)
+    |
+    |---- RutaActivity
+              |
+              |---- DetalleBarActivity
+                         |
+                         |---- Llamar
+                         |---- Web
+                         |---- Cómo llegar
+                         |---- Compartir
+                         |
+                         |---- ResenaActivity
+                                   |
+                                   |---- Devuelve reseña
+
+### 1. Recorrido completo de la aplicación
+
+Se comprueba el recorrido desde la pantalla principal hasta la publicación de una reseña y la vuelta a la ficha del bar.
+
+- [Entrega2.1.1.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.1.1.png)
+- [Entrega2.1.2.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.1.2.png)
+- [Entrega2.1.3.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.1.3.png)
+- [Entrega2.1.4.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.1.4.png)
+- [Entrega2.1.5.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.1.5.png)
+
+### 2. Giro de pantalla
+
+Se comprueba que los datos introducidos en el formulario de reseña se conservan al girar la pantalla, sin perder los cambios realizados.
+
+- [Entrega2.2.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.2.png)
+
+### 3. Persistencia de datos
+
+Se cierra la aplicación por completo y se vuelve a abrir para comprobar que se conservan las preferencias y los datos guardados.
+
+- [Entrega2.3.1.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.3.1.png)
+- [Entrega2.3.2.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.3.2.png)
+- [Entrega2.3.3.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.3.3.png)
+- [Entrega2.3.4.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.3.4.png)
+
+### 4. Intents implícitos
+
+Se comprueba el funcionamiento de las cuatro acciones externas desde la ficha de un bar, utilizando un emulador con Google Play:
+
+- Llamar al establecimiento.
+- Abrir su página web.
+- Consultar cómo llegar mediante Maps.
+- Compartir la información del bar.
+
+Capturas:
+
+- [Entrega2.4.1.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.4.1.png)
+- [Entrega2.4.2.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.4.2.png)
+- [Entrega2.4.3.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.4.3.png)
+- [Entrega2.4.4.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.4.4.png)
+
+### 5. Modo avión y conexión
+
+Se activa el modo avión para comprobar que la aplicación detecta la ausencia de conexión y desactiva el botón para abrir la página web.
+
+- [Entrega2.5.1.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.5.1.png)
+- [Entrega2.5.2.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.5.2.png) (la letra es pequeña)
+
+### 6. Notificaciones y permisos
+
+Se comprueba el comportamiento de las notificaciones con la opción activada y desactivada desde los ajustes de GastroVote, así como con el permiso de notificaciones concedido y denegado desde Android.
+
+- [Entrega2.6.1.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.6.1.png)
+- [Entrega2.6.2.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.6.2.png)
+- [Entrega2.6.3.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.6.3.png)
+- [Entrega2.6.4.png](https://github.com/Gines3/GastroVoteG-Gines/blob/entrega2/docs/capturas/Entrega2.6.4.png)
+
+
+
+Limitaciones conocidas
+
+Los teléfonos, direcciones y páginas web utilizados en los bares son datos de ejemplo para probar las funcionalidades de la aplicación.
+
+Las páginas web de ejemplo no corresponden a sitios oficiales de los establecimientos.
