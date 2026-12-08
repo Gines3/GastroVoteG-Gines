@@ -90,8 +90,8 @@
     <string name="texto_resenado">✓ Reseñado</string>
     <string name="texto_sin_resenar">Sin reseñar</string>
     <string name="titulo_ficha">Ficha del bar</string>
-    <string name="marcar_favorito">Añadir a favoritos ♥</string>
-    <string name="quitar_favorito">Quitar de favoritos ♥</string>
+    <string name="marcar_favorito">♥</string>
+    <string name="quitar_favorito">♡</string>
     <string name="ultima_resena">Tu última reseña</string>
     <string name="sin_resenas">Todavía no has publicado ninguna reseña.</string>
     <string name="escribir_resena">Escribir reseña</string>
