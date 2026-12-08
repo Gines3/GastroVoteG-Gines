@@ -12,6 +12,13 @@ import android.widget.RatingBar;
 import androidx.appcompat.widget.SwitchCompat;
 import android.widget.TextView;
 import android.widget.Toast;
+import android.Manifest;
+import android.content.pm.PackageManager;
+import android.os.Build;
+
+import androidx.core.app.NotificationCompat;
+import androidx.core.app.NotificationManagerCompat;
+import androidx.core.content.ContextCompat;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AlertDialog;
@@ -308,10 +315,29 @@ public class ResenaActivity extends AppCompatActivity {
             boolean[] baresResenados =
                     preferencias.obtenerBaresResenados(nombresBares.length);
 
+            int baresAntes = 0;
+
+            for (boolean resenado : baresResenados) {
+                if (resenado) {
+                    baresAntes++;
+                }
+            }
+
             baresResenados[barActual] = true;
 
             preferencias.guardarBaresResenados(baresResenados);
             preferencias.guardarResena(barActual, resumen);
+
+            int baresDespues = 0;
+
+            for (boolean resenado : baresResenados) {
+                if (resenado) {
+                    baresDespues++;
+                }
+            }
+
+            mostrarNotificaciones(baresDespues, baresAntes < nombresBares.length
+                    && baresDespues == nombresBares.length);
 
             Intent resultado = new Intent();
             resultado.putExtra(Constantes.EXTRA_RESENA, resumen);
@@ -380,7 +406,7 @@ public class ResenaActivity extends AppCompatActivity {
             return;
         }
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+        if (Build.VERSION.SDK_INT >= 33
                 && ContextCompat.checkSelfPermission(
                 this,
                 Manifest.permission.POST_NOTIFICATIONS

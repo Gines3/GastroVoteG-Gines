@@ -2,6 +2,10 @@
 package es.dam.gastrovote.rodriguezmorales;
 
 //Ginés Rodríguez Morales 2 DAM
+import android.view.Menu;
+import android.view.MenuItem;
+import android.content.Intent;
+import androidx.appcompat.app.AlertDialog;
 
 import android.content.Context;
 import android.net.ConnectivityManager;
@@ -10,11 +14,19 @@ import android.net.NetworkCapabilities;
 import android.os.Bundle;
 import android.widget.ProgressBar;
 import android.widget.TextView;
-import android.content.Intent;
 import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
+import android.Manifest;
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.content.pm.PackageManager;
+import android.os.Build;
+
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
+import androidx.core.content.ContextCompat;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -25,6 +37,8 @@ public class MainActivity extends AppCompatActivity {
 
     private Preferencias preferencias;
     private boolean[] baresResenados;
+    private ActivityResultLauncher<String> solicitudPermisoNotificaciones;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -50,15 +64,7 @@ public class MainActivity extends AppCompatActivity {
         tvEstadoConexion = findViewById(R.id.tvEstadoConexion);
         pbRuta = findViewById(R.id.pbRuta);
 
-        String nombre = preferencias.obtenerNombre();
-
-        if (nombre.equals("Usuario") || nombre.trim().isEmpty()) {
-            tvSaludo.setText(R.string.saludo_inicial);
-        } else {
-            tvSaludo.setText(
-                    getString(R.string.saludo_personalizado, nombre)
-            );
-        }
+       actualizarSaludo();
 
         int cantidadBares = getResources()
                 .getStringArray(R.array.bares).length;
