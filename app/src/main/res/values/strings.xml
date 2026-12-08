@@ -82,4 +82,11 @@
     <string name="estado_datos">● Conectado por datos móviles</string>
     <string name="ver_la_ruta">VER LA RUTA</string>
     <string name="resumen_resena">Tapa: %1$s\nBar: %2$s\nTamaño: %3$s\nPrecio base: %4$s €\nPrecio según tamaño: %5$s €\nDescuento estudiante: %6$s €\nPrecio final: %7$s €\nPuntuación: %8$s/5\nCalidad-precio: %9$d/10\nMe gusta: %10$s\nEtiquetas: %11$s\nComentario: %12$s</string>
+    <string name="titulo_ruta">Ruta gastronómica</string>
+    <string name="texto_tapa">Tapa: %1$s</string>
+    <string name="texto_resenado">✓ Reseñado</string>
+    <string name="texto_sin_resenar">Sin reseñar</string>
+    <string name="texto_favorito">★</string>
+    <string name="texto_no_favorito">☆</string>
+
 </resources>

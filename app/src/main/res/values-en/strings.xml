@@ -83,4 +83,10 @@
     <string name="estado_datos">● Connected via mobile data</string>
     <string name="ver_la_ruta">VIEW THE ROUTE</string>
     <string name="resumen_resena">Tapa: %1$s\nBar: %2$s\nSize: %3$s\nBase price: %4$s €\nPrice according to size: %5$s €\nStudent discount: %6$s €\nFinal price: %7$s €\nRating: %8$s/5\nValue for money: %9$d/10\nLike: %10$s\nTags: %11$s\nComment: %12$s</string>
+    <string name="titulo_ruta">Gastronomic route</string>
+    <string name="texto_tapa">Tapa: %1$s</string>
+    <string name="texto_resenado">✓ Reviewed</string>
+    <string name="texto_sin_resenar">Not reviewed</string>
+    <string name="texto_favorito">★</string>
+    <string name="texto_no_favorito">☆</string>
 </resources>
