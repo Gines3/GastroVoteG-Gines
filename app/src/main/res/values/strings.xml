@@ -107,5 +107,20 @@
     <string name="conexion_datos">Conectado por datos móviles</string>
     <string name="no_app_disponible">No hay ninguna aplicación disponible para esta acción.</string>
     <string name="marca_resenada">✓</string>
+
+
+    <string name="menu_ajustes">Ajustes</string>
+    <string name="menu_acerca">Acerca de</string>
+    <string name="menu_compartir">Compartir GastroVote</string>
+
+    <string name="acerca_titulo">Acerca de GastroVote</string>
+    <string name="acerca_mensaje">GastroVote\nVersión 1.0\nAutor: Ginés Rodríguez Morales</string>
+    <string name="compartir_texto">Estoy utilizando GastroVote para descubrir y valorar tapas.</string>
+    <string name="titulo_ajustes">Ajustes</string>
+    <string name="etiqueta_nombre">Nombre de usuario</string>
+    <string name="ayuda_nombre">Escribe tu nombre</string>
+    <string name="activar_notificaciones">Recibir notificaciones</string>
+    <string name="guardar_ajustes">Guardar cambios</string>
+    <string name="ajustes_guardados">Ajustes guardados correctamente</string>
 </resources>
 

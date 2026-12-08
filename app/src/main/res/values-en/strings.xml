@@ -109,4 +109,19 @@
     <string name="no_app_disponible">No app is available for this action.</string>
     <string name="marca_resenada">✓</string>
 
+
+    <string name="menu_ajustes">Settings</string>
+    <string name="menu_acerca">About</string>
+    <string name="menu_compartir">Share GastroVote</string>
+
+    <string name="acerca_titulo">About GastroVote</string>
+    <string name="acerca_mensaje">GastroVote\nVersion 1.0\nAuthor: Ginés Rodríguez Morales</string>
+    <string name="compartir_texto">Im using GastroVote to discover and rate tapas.</string>
+    <string name="titulo_ajustes">Settings</string>
+    <string name="etiqueta_nombre">Username</string>
+    <string name="ayuda_nombre">Enter your name</string>
+    <string name="activar_notificaciones">Receive notifications</string>
+    <string name="guardar_ajustes">Save changes</string>
+    <string name="ajustes_guardados">Settings saved successfully</string>
+
 </resources>
