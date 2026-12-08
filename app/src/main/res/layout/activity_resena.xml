@@ -18,7 +18,7 @@
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         android:background="@color/color_principal"
-        app:title="@string/nueva_reseña"
+        app:title="@string/nueva_resena"
         app:titleTextColor="@color/blanco" />
 
     <ScrollView
