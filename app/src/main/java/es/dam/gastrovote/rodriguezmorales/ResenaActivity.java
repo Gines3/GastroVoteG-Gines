@@ -372,6 +372,59 @@ public class ResenaActivity extends AppCompatActivity {
                 || rgTamano.getCheckedRadioButtonId() != R.id.rbTapa
                 || sbCalidadPrecio.getProgress() != 5;
     }
+    private void mostrarNotificaciones(int cantidad, boolean rutaCompletada) {
+
+        Preferencias preferencias = new Preferencias(this);
+
+        if (!preferencias.obtenerNotificaciones()) {
+            return;
+        }
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+                && ContextCompat.checkSelfPermission(
+                this,
+                Manifest.permission.POST_NOTIFICATIONS
+        ) != PackageManager.PERMISSION_GRANTED) {
+            return;
+        }
+
+        NotificationManagerCompat gestor = NotificationManagerCompat.from(this);
+
+        if (!gestor.areNotificationsEnabled()) {
+            return;
+        }
+
+        NotificationCompat.Builder notificacionResena =
+                new NotificationCompat.Builder(this, Constantes.CANAL_NOTIFICACIONES)
+                        .setSmallIcon(R.mipmap.ic_launcher)
+                        .setContentTitle(getString(R.string.notificacion_resena_titulo))
+                        .setContentText(getString(
+                                R.string.notificacion_resena_texto,
+                                cantidad
+                        ))
+                        .setPriority(NotificationCompat.PRIORITY_DEFAULT)
+                        .setAutoCancel(true);
+
+        gestor.notify(
+                Constantes.ID_NOTIFICACION_RESENA,
+                notificacionResena.build()
+        );
+
+        if (rutaCompletada) {
+            NotificationCompat.Builder notificacionRuta =
+                    new NotificationCompat.Builder(this, Constantes.CANAL_NOTIFICACIONES)
+                            .setSmallIcon(R.mipmap.ic_launcher)
+                            .setContentTitle(getString(R.string.notificacion_ruta_titulo))
+                            .setContentText(getString(R.string.notificacion_ruta_texto))
+                            .setPriority(NotificationCompat.PRIORITY_DEFAULT)
+                            .setAutoCancel(true);
+
+            gestor.notify(
+                    Constantes.ID_NOTIFICACION_RUTA,
+                    notificacionRuta.build()
+            );
+        }
+    }
     }
 
 
