@@ -33,6 +33,15 @@ public class MainActivity extends AppCompatActivity {
 
         preferencias = new Preferencias(this);
 
+        solicitudPermisoNotificaciones = registerForActivityResult(
+                new ActivityResultContracts.RequestPermission(),
+                concedido -> {
+                }
+        );
+
+        crearCanalNotificaciones();
+        solicitarPermisoNotificaciones();
+
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
 
