@@ -241,7 +241,9 @@ public class DetalleBarActivity extends AppCompatActivity {
         }
     }
 
+
     private void actualizarConexion() {
+
         ConnectivityManager gestor = (ConnectivityManager)
                 getSystemService(Context.CONNECTIVITY_SERVICE);
 
@@ -250,35 +252,52 @@ public class DetalleBarActivity extends AppCompatActivity {
             return;
         }
 
-        Network red = gestor.getActiveNetwork();
+        Network[] redes = gestor.getAllNetworks();
 
-        if (red == null) {
-            mostrarSinConexion();
-            return;
+        boolean conectado = false;
+
+        for (Network red : redes) {
+
+            NetworkCapabilities capacidades =
+                    gestor.getNetworkCapabilities(red);
+
+            if (capacidades == null
+                    || !capacidades.hasCapability(
+                    NetworkCapabilities.NET_CAPABILITY_INTERNET)) {
+                continue;
+            }
+
+            if (capacidades.hasTransport(
+                    NetworkCapabilities.TRANSPORT_WIFI)) {
+
+                tvEstadoConexion.setText(R.string.conexion_wifi);
+                btnWeb.setEnabled(true);
+                conectado = true;
+                break;
+
+            } else if (capacidades.hasTransport(
+                    NetworkCapabilities.TRANSPORT_CELLULAR)) {
+
+                tvEstadoConexion.setText(R.string.conexion_datos);
+                btnWeb.setEnabled(true);
+                conectado = true;
+                break;
+
+            } else if (capacidades.hasTransport(
+                    NetworkCapabilities.TRANSPORT_ETHERNET)) {
+
+                tvEstadoConexion.setText(R.string.conexion_ethernet);
+                btnWeb.setEnabled(true);
+                conectado = true;
+                break;
+            }
         }
 
-        NetworkCapabilities capacidades =
-                gestor.getNetworkCapabilities(red);
-
-        if (capacidades == null) {
-            mostrarSinConexion();
-
-        } else if (capacidades.hasTransport(
-                NetworkCapabilities.TRANSPORT_WIFI)) {
-
-            tvEstadoConexion.setText(R.string.conexion_wifi);
-            btnWeb.setEnabled(true);
-
-        } else if (capacidades.hasTransport(
-                NetworkCapabilities.TRANSPORT_CELLULAR)) {
-
-            tvEstadoConexion.setText(R.string.conexion_datos);
-            btnWeb.setEnabled(true);
-
-        } else {
+        if (!conectado) {
             mostrarSinConexion();
         }
     }
+
 
     private void mostrarSinConexion() {
         tvEstadoConexion.setText(R.string.conexion_sin_red);

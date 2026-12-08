@@ -64,7 +64,7 @@ public class MainActivity extends AppCompatActivity {
         tvEstadoConexion = findViewById(R.id.tvEstadoConexion);
         pbRuta = findViewById(R.id.pbRuta);
 
-       actualizarSaludo();
+        actualizarSaludo();
 
         int cantidadBares = getResources()
                 .getStringArray(R.array.bares).length;
@@ -121,6 +121,8 @@ public class MainActivity extends AppCompatActivity {
         );
     }
 
+
+
     private void actualizarConexion() {
 
         ConnectivityManager gestor = (ConnectivityManager)
@@ -131,30 +133,45 @@ public class MainActivity extends AppCompatActivity {
             return;
         }
 
-        Network red = gestor.getActiveNetwork();
+        Network[] redes = gestor.getAllNetworks();
 
-        if (red == null) {
-            tvEstadoConexion.setText(R.string.estado_sin_conexion);
-            return;
+        boolean conectado = false;
+
+        for (Network red : redes) {
+
+            NetworkCapabilities capacidades =
+                    gestor.getNetworkCapabilities(red);
+
+            if (capacidades == null
+                    || !capacidades.hasCapability(
+                    NetworkCapabilities.NET_CAPABILITY_INTERNET)) {
+                continue;
+            }
+
+            if (capacidades.hasTransport(
+                    NetworkCapabilities.TRANSPORT_WIFI)) {
+
+                tvEstadoConexion.setText(R.string.estado_wifi);
+                conectado = true;
+                break;
+
+            } else if (capacidades.hasTransport(
+                    NetworkCapabilities.TRANSPORT_CELLULAR)) {
+
+                tvEstadoConexion.setText(R.string.estado_datos);
+                conectado = true;
+                break;
+
+            } else if (capacidades.hasTransport(
+                    NetworkCapabilities.TRANSPORT_ETHERNET)) {
+
+                tvEstadoConexion.setText(R.string.estado_ethernet);
+                conectado = true;
+                break;
+            }
         }
 
-        NetworkCapabilities capacidades =
-                gestor.getNetworkCapabilities(red);
-
-        if (capacidades == null) {
-            tvEstadoConexion.setText(R.string.estado_sin_conexion);
-
-        } else if (capacidades.hasTransport(
-                NetworkCapabilities.TRANSPORT_WIFI)) {
-
-            tvEstadoConexion.setText(R.string.estado_wifi);
-
-        } else if (capacidades.hasTransport(
-                NetworkCapabilities.TRANSPORT_CELLULAR)) {
-
-            tvEstadoConexion.setText(R.string.estado_datos);
-
-        } else {
+        if (!conectado) {
             tvEstadoConexion.setText(R.string.estado_sin_conexion);
         }
     }
