@@ -124,4 +124,12 @@
     <string name="guardar_ajustes">Save changes</string>
     <string name="ajustes_guardados">Settings saved successfully</string>
 
+    <string name="canal_notificaciones">GastroVote</string>
+    <string name="descripcion_canal_notificaciones">Notifications about reviews and route progress</string>
+
+    <string name="notificacion_resena_titulo">Review published!</string>
+    <string name="notificacion_resena_texto">You have reviewed %1$d of 8 bars</string>
+    <string name="notificacion_ruta_titulo">Route completed!</string>
+    <string name="notificacion_ruta_texto">You have reviewed all 8 GastroVote bars</string>
+
 </resources>

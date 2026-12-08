@@ -122,5 +122,13 @@
     <string name="activar_notificaciones">Recibir notificaciones</string>
     <string name="guardar_ajustes">Guardar cambios</string>
     <string name="ajustes_guardados">Ajustes guardados correctamente</string>
+
+    <string name="canal_notificaciones">GastroVote</string>
+    <string name="descripcion_canal_notificaciones">Avisos sobre reseñas y progreso de la ruta</string>
+
+    <string name="notificacion_resena_titulo">¡Reseña publicada!</string>
+    <string name="notificacion_resena_texto">Llevas %1$d de 8 bares</string>
+    <string name="notificacion_ruta_titulo">¡Ruta completada!</string>
+    <string name="notificacion_ruta_texto">Has reseñado los 8 bares de GastroVote</string>
 </resources>
 
