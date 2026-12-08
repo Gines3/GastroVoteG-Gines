@@ -10,6 +10,16 @@
           <theme>@style/Theme.GastroVote</theme>
         </config>
       </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_ajustes.xml">
+        <config>
+          <theme>@style/Theme.GastroVote</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_detalle_bar.xml">
+        <config>
+          <theme>@style/Theme.GastroVote</theme>
+        </config>
+      </layout>
       <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml">
         <config>
           <theme>@style/Theme.GastroVote</theme>
@@ -20,17 +30,26 @@
           <theme>@style/Theme.GastroVote</theme>
         </config>
       </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_ruta.xml">
+        <config>
+          <theme>@style/Theme.GastroVote</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/menu/menu_principal.xml">
+        <config>
+          <theme>@style/Theme.GastroVote</theme>
+        </config>
+      </layout>
     </layouts>
   </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4850078e-95b7-4767-8184-2fb0cbba1d3a" name="Changes" comment="Quito más campos innecesarios y modifico otros, añadiendo parte de la funcionalidad">
+    <list default="true" id="4850078e-95b7-4767-8184-2fb0cbba1d3a" name="Changes" comment="Creo la constante Clave_ULTIMA_Resena para preferencias">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/activity_resena.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_resena.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/values/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values/strings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/es/dam/gastrovote/rodriguezmorales/ResenaActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/es/dam/gastrovote/rodriguezmorales/ResenaActivity.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,8 +85,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
+        <option value="resourceFile" />
         <option value="layoutResourceFile" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -215,32 +235,43 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Añado los nuevos strings y cambio calidad_precio_inicial , para que se ajuste a calidad_precio_valor(antes era &quot;5/10&quot;, ahora es &quot;Calidad-precio: 5/10&quot;" />
-    <MESSAGE value="Añado la funcionalidad de valoración(las estrellas), tamaño de tapa(el radiogroup), calidad-precio (el seekbar con el textview) y etiquetas(checkbox)" />
-    <MESSAGE value="Añado el string para la ampliacion opcional Contador de caracteres" />
-    <MESSAGE value="He añadido el textView de contador de caracteres en activity_main.xml y además he cambiado dos lineas android:text de btnBarSiguiente y btnBarAnterior porque no usaban el @String/bar_... originalmente(ahora lo usan)" />
-    <MESSAGE value="Añado la funcionalidad de la ampliacion Contador de caracteres" />
-    <MESSAGE value="Añado un linear layout a MeGusta para que se ajuste al modelo, ahora el boton es rojo , antes estaba escondido" />
-    <MESSAGE value="Implemento cálculo de precio(cambiando el metodo antiguo) segun tamaño racion y tengo en cuenta el descuento" />
-    <MESSAGE value="Implemento publicacion de reseñas, y confirmacion para limpieza, cambiando(calcularPrecio,limpiar) metodos" />
-    <MESSAGE value="Añado nuevos textos para la nueva funcionalidad" />
-    <MESSAGE value="Añado nuevos textos para el progreso ruta y la ampliacion de logro al reseñar 3 bares distintos" />
-    <MESSAGE value="Añado funcionalidad progreso ruta y comprobacion , además logro de la ampliación, creando metodo actualizar ruta que se pone en CalcularPrecio, ahora llamado publicarResena" />
-    <MESSAGE value="Añado un tercer estilo reutilizable" />
-    <MESSAGE value="Quite campos redundantes" />
-    <MESSAGE value="Traduccion al ingles" />
-    <MESSAGE value="Quite codigo que establecia el formato de los digitos , lo remplace por codigo que coje el formato del Locale, tambien añadi el toast de icono favorito" />
-    <MESSAGE value="Creo los colores para el modo oscuro" />
-    <MESSAGE value="Quito referencias a los campos redundantes, sustituyendolo por tools:text para que no se rompa, tambien implemento el tercer estilo de Styles.xml en varios campos que usaban el colorTexto secundario de colors.xml" />
-    <MESSAGE value="Añado los datos a array(En la carpeta correcta)" />
-    <MESSAGE value="Actualizo el metodo Actualizar bar" />
-    <MESSAGE value="Borro los campos innecesarios" />
-    <MESSAGE value="Borro metodos innecesarios" />
-    <MESSAGE value="Quito los campos innecesarios" />
-    <MESSAGE value="Añado string  separador tapa" />
-    <MESSAGE value="Termino la interfaz de Resena usando toolbar" />
-    <MESSAGE value="Quito más campos innecesarios y modifico otros, añadiendo parte de la funcionalidad" />
-    <option name="LAST_COMMIT_MESSAGE" value="Quito más campos innecesarios y modifico otros, añadiendo parte de la funcionalidad" />
+    <MESSAGE value="Implemento la lista de bares y los favoritos" />
+    <MESSAGE value="Implemento gestion y publicacion de reseñas, asegurandome de que al girar el movil no se pierdan datos" />
+    <MESSAGE value="Actualizada la pantalla principal de gastrovote con los nuevos imports" />
+    <MESSAGE value="Añadida ficha de bar y acciones" />
+    <MESSAGE value="corregido reseña a resena" />
+    <MESSAGE value="Actualizo manifest con actividades y permiso" />
+    <MESSAGE value="Añado el ✓ que antes no se veia" />
+    <MESSAGE value="Añado ✓" />
+    <MESSAGE value="uso los colores de colors" />
+    <MESSAGE value="Nuevos strings" />
+    <MESSAGE value="añadir themes para el modo claro y oscuro" />
+    <MESSAGE value="añadi menu para ajustes" />
+    <MESSAGE value="Creo la clase y el Xml de ajustes" />
+    <MESSAGE value="corrigo la actualizacion y ahora es un metodo" />
+    <MESSAGE value="Creo metodos para los ajustes, el menu, los permisos etc" />
+    <MESSAGE value="creo metodo para mostrar notificaciones, que tiene en cuenta los permisos" />
+    <MESSAGE value="Pedir permiso notificaciones" />
+    <MESSAGE value="Añado nuevos  campos" />
+    <MESSAGE value="Añado notificaciones a Resena Activity y Main" />
+    <MESSAGE value="Mejore la legibilidad del texto de los ajustes de los 3 puntos en modo oscuro y claro, cambiando el Popup a AppCompat en lugar de AppCompat.light" />
+    <MESSAGE value="Añado nuevos strings relacionados con la conexion" />
+    <MESSAGE value="Reparo los metodos de actualizarConexion, ahora detectan el internet de forma correcta" />
+    <MESSAGE value="Adapto el texto de favoritos para detalle bar" />
+    <MESSAGE value="Modifique el detalle xml para que se ajustara más al ejemplo del documento" />
+    <MESSAGE value="Creo la constante Clave_ULTIMA_Resena para preferencias" />
+    <option name="LAST_COMMIT_MESSAGE" value="Creo la constante Clave_ULTIMA_Resena para preferencias" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/app/src/main/java/es/dam/gastrovote/rodriguezmorales/MainActivity.java</url>
+          <line>53</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">
@@ -257,12 +288,12 @@
         </entry>
         <entry key="es.dam.gastrovote.rodriguezmorales">
           <value>
-            <CheckInfo lastCheckTimestamp="1796648399500" />
+            <CheckInfo lastCheckTimestamp="1796735148951" />
           </value>
         </entry>
         <entry key="es.dam.gastrovote.rodriguezmorales.test">
           <value>
-            <CheckInfo lastCheckTimestamp="1796648399499" />
+            <CheckInfo lastCheckTimestamp="1796735148949" />
           </value>
         </entry>
       </map>

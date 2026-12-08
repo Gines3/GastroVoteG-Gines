@@ -30,7 +30,6 @@ import androidx.activity.OnBackPressedCallback;
 
 public class ResenaActivity extends AppCompatActivity {
 
-
         // Arrays para almacenar
         // los datos de los bares y sus tapas
         private String[] nombresBares;
