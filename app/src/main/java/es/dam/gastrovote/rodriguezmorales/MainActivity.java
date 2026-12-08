@@ -56,6 +56,13 @@ public class MainActivity extends AppCompatActivity {
 
         actualizarProgresoRuta();
         actualizarConexion();
+        //Conexion con ruta
+        Button btnVerRuta = findViewById(R.id.btnVerRuta);
+
+        btnVerRuta.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, RutaActivity.class);
+            startActivity(intent);
+        });
     }
 
     @Override
