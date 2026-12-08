@@ -6,7 +6,6 @@
         <item name="colorOnPrimary">@color/blanco</item>
         <item name="android:windowBackground">@color/fondo</item>
         <item name="android:colorBackground">@color/fondo</item>
-        <item name="actionMenuTextColor">@color/blanco</item>
     </style>
 
     <style name="Theme.GastroVote" parent="Base.Theme.GastroVote" />

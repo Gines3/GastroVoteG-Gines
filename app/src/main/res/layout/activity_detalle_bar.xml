@@ -20,7 +20,7 @@
             android:background="@color/color_principal"
             app:title="@string/titulo_ficha"
             app:titleTextColor="@color/blanco"
-            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+            app:popupTheme="@style/ThemeOverlay.AppCompat" />
 
         <LinearLayout
             android:layout_width="match_parent"
