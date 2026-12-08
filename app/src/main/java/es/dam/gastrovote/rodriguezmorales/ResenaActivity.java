@@ -18,6 +18,7 @@ import androidx.appcompat.app.AlertDialog;
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
 import java.util.Locale;
+import androidx.activity.OnBackPressedCallback;
 //Ginés Rodríguez Morales 2 DAM
 
 public class ResenaActivity extends AppCompatActivity {
@@ -317,6 +318,7 @@ public class ResenaActivity extends AppCompatActivity {
 
             setResult(RESULT_OK, resultado);
             finish();
+
         }
 
         private void limpiarFormulario() {
