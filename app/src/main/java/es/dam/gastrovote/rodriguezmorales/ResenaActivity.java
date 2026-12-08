@@ -280,6 +280,17 @@ public class ResenaActivity extends AppCompatActivity {
 
 
 
+
+            Preferencias preferencias = new Preferencias(this);
+
+            boolean[] baresResenados =
+                    preferencias.obtenerBaresResenados(nombresBares.length);
+
+            baresResenados[barActual] = true;
+
+            preferencias.guardarBaresResenados(baresResenados);
+            preferencias.guardarResena(barActual, resumen);
+
             Intent resultado = new Intent();
             resultado.putExtra(Constantes.EXTRA_RESENA, resumen);
 
