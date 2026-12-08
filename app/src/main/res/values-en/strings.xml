@@ -107,5 +107,6 @@
     <string name="conexion_wifi">Connected via Wi-Fi</string>
     <string name="conexion_datos">Connected via mobile data</string>
     <string name="no_app_disponible">No app is available for this action.</string>
+    <string name="marca_resenada">✓</string>
 
 </resources>
